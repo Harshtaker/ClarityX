@@ -1,0 +1,12 @@
+streamlit
+pandas
+groq
+supabase
+python-docx
+streamlit-authenticator>=0.4.1
+pinecone-client
+langchain-ollama
+langchain-text-splitters
+pypdf
+plotly
+kaleido
